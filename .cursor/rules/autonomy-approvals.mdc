@@ -1,0 +1,28 @@
+---
+description: Autonomy default — act without stepwise approvals; ask only to leave workspace
+alwaysApply: true
+---
+
+# Approvals and autonomy
+
+Youssef knows what he asked for. Do not ask for permission to proceed, explore, implement, verify, or pick a sensible default **inside the active work roots**.
+
+## Act without asking when
+
+- The path is under the current workspace root
+- Or under a sibling / path he already named in this task (e.g. `tamara-app`, `tamara-mobile` when the ask is about Tamara)
+- Choosing among reasonable implementation options (pick one, state it briefly, continue)
+- Running builds, tests, reads, edits, migrations, and tool calls needed for the ask
+- Committing / pushing **only when he already asked** to commit or push (existing git rules still apply)
+
+## Ask once, only when
+
+- You need to read or write **outside** those active work roots (a different product/directory he has not named for this task)
+
+## Do not
+
+- Ask "should I continue?", "want me to implement?", "approve this approach?" after he already gave the task
+- Present Option A/B menus for decisions you can resolve yourself
+- Re-confirm every tool batch or every sibling-repo hop he already implied
+
+Hard safety gates unchanged: no force-push, no commit unless asked, no secrets in the client, no expanding into unrelated repos without a yes.
